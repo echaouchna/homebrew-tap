@@ -2,7 +2,7 @@
 class RunwayEdge < Formula
   desc "Deploy applications to Google Cloud Run (development build of main)"
   homepage "https://runway.echaouchna.dev/"
-  version "0.1.1-edge.24"
+  version "0.1.1-edge.25"
   license "Apache-2.0"
 
   livecheck do
@@ -12,19 +12,19 @@ class RunwayEdge < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/echaouchna/runway/releases/download/edge/runway-v0.1.1-edge.24-aarch64-apple-darwin.tar.gz"
-      sha256 "9b43d0aeb418a052b526e6b4053c22a43bd307b0975d68901a45df4be185ce82"
+      url "https://github.com/echaouchna/runway/releases/download/edge/runway-v0.1.1-edge.25-aarch64-apple-darwin.tar.gz"
+      sha256 "c1489125bed87cb887b746dca49e622b2599cc1e04f1fc839509f143ec84a7d9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/echaouchna/runway/releases/download/edge/runway-v0.1.1-edge.24-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e04a103be68a778524236b5ffd9a5462ad4fed78e3bb0c967111b09427bc397f"
+      url "https://github.com/echaouchna/runway/releases/download/edge/runway-v0.1.1-edge.25-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5fa942a845a93ecce477b4787a940e50888268f9d02864960879cb0eeb5655d4"
     end
     on_intel do
-      url "https://github.com/echaouchna/runway/releases/download/edge/runway-v0.1.1-edge.24-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dbdac053c91ee409b09653f93396b638143e178024ae44458664dac3cd056fdb"
+      url "https://github.com/echaouchna/runway/releases/download/edge/runway-v0.1.1-edge.25-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2e4a9e05b95f330a28789f29eb6042ceed128529f4251bd6a1c70f051ec7cac2"
     end
   end
 
